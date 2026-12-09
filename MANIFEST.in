@@ -1,0 +1,15 @@
+include README.md LICENSE CITATION.cff THIRD_PARTY_NOTICES.md CHANGELOG.md CONTRIBUTING.md
+include AUTHORS.md AGENTS.md
+include environment.yml
+include .env.example
+recursive-include .streamlit *.toml
+recursive-include LICENSES *.txt
+recursive-include docs *.md *.json
+recursive-include tools *.py
+prune runs
+prune results
+global-exclude *.py[cod]
+include env/install_linux.sh
+include env/engines-linux.yml
+include env/install_windows.ps1
+recursive-include tests/data *.md *.fna *.gff *.faa

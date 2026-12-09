@@ -1,0 +1,27 @@
+name: metalnet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9.16
+  - pip=24.3.1
+  - pip:
+      - torch==1.13.1
+      - numpy==1.25.0
+      - pandas==1.5.3
+      - scikit-learn==1.2.2
+      - scipy==1.10.1
+      - spacy==3.5.3
+      - fastai==2.7.12
+      - torchvision==0.14.1
+      - lightgbm==3.3.5
+      - catboost==1.2
+      - xgboost==1.7.5
+      - autogluon.tabular==0.8.0
+      - fair-esm==2.0.0
+      - biopython==1.81
+      - absl-py==2.1.0
+      - more-itertools==10.5.0
+      - networkx==3.1
+      - graphviz==0.20.1
+      - pyyaml==6.0.2
+      - gdown==5.2.0

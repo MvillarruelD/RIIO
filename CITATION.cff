@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the associated manuscript when available. Software authorship and author order are provisional pending final manuscript submission."
+type: software
+title: "RIIO: Regulator, Inducer/Effector & Operator inference"
+version: 1.0.0
+date-released: "2026-12-09"
+authors:
+  - family-names: "Villarruel Dujovne"
+    given-names: "Matías"
+    email: "mvillarruel@leloir.org.ar"
+repository-code: "https://github.com/MvillarruelD/RIIO"
+url: "https://github.com/MvillarruelD/RIIO"
+license:
+  - MIT
+  - GPL-3.0-only
+keywords:
+  - transcription factor
+  - metalloregulator
+  - effector inference
+  - operator prediction
+  - regulon reconstruction
+  - bacterial genomics

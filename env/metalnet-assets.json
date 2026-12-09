@@ -1,0 +1,1654 @@
+{
+  "archives": {
+    "model_1.zip": {
+      "MetalNet_AutogluonModels/__version__": {
+        "bytes": 5,
+        "sha256": "dd95472b8c0a81c48adabbe42d451bc1343dade7d15ad83263df0f77a66b20ff"
+      },
+      "MetalNet_AutogluonModels/learner.pkl": {
+        "bytes": 462013,
+        "sha256": "18568be376c0f53b9cffaf52880a138eed7c72753434b7ba1035b82214b59230"
+      },
+      "MetalNet_AutogluonModels/metadata.json": {
+        "bytes": 4006,
+        "sha256": "13088946b1ab408f248be8d82b2f81cc3f677094ffccbbb56bfbbdb3a08375df"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/model.pkl": {
+        "bytes": 20906,
+        "sha256": "757f7c92aa7e20429a50f8e671b1a21d386968e89ca0f450166cdd42a7712e25"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F1/model.pkl": {
+        "bytes": 2489428,
+        "sha256": "bbad625b1f21d68e2c86e85d56d6c27d050ded984e4e4b3146a963402b2efe7c"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F2/model.pkl": {
+        "bytes": 2332788,
+        "sha256": "9ac7b6f50da4f5fc25609f3976f20be43d5f852381c3193266fdf0874091b764"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F3/model.pkl": {
+        "bytes": 2369699,
+        "sha256": "12ab1b221c8add28844c7e27916d94210afe04314a3bf72e1dfd7ff1d917e704"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F4/model.pkl": {
+        "bytes": 2465419,
+        "sha256": "58bf0772fe53d9e9fd1e62169fed1edb777a8636061bf0e511c80765e4c687eb"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F5/model.pkl": {
+        "bytes": 2386771,
+        "sha256": "b8167e5f810ff4d252f405b7e58b972e1d7732cb54851555b685c575c60caab9"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F6/model.pkl": {
+        "bytes": 2424635,
+        "sha256": "86fdeebd1fff0f8958b5cd0084214295acdb656bc0ae2a78f6ff19c98cd9e4b4"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F7/model.pkl": {
+        "bytes": 2662067,
+        "sha256": "f8945d6ed473da205cc50b8815c97e745fd13ba2931429b6fa370c15e69121d6"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/S1F8/model.pkl": {
+        "bytes": 2272643,
+        "sha256": "8ae917a7cd9856c1a6cf5c6f257a8faa41dd6df93790707f0f30bfe560485708"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/utils/model_template.pkl": {
+        "bytes": 827,
+        "sha256": "4c136266ba2281b68ae879ba064a021448a48d61a609f75c078db3a666950cc0"
+      },
+      "MetalNet_AutogluonModels/models/CatBoost_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "baf777ca219ad486f0b340c768c22594515f8827e7c9a1847c16b01141601d25"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesEntr_BAG_L1/model.pkl": {
+        "bytes": 20627,
+        "sha256": "761e8c8edb5770f50c4092ad451e94dd391fef1b5089339bbe9f3f6662c4adfe"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesEntr_BAG_L1/S1F1/model.pkl": {
+        "bytes": 123025772,
+        "sha256": "4499534fb34853d7a99bf8fc79065cd593aeb21eedc73f9376b138cc38034b98"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesEntr_BAG_L1/utils/model_template.pkl": {
+        "bytes": 871,
+        "sha256": "e1a12800af30381b094c3e7457aaa032d876857f1d5ea9b754a75e3ec85cb7d4"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesEntr_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "e6b91ea4f16bb5bfe2ad85be6632a972ab863fbff846fa9810fd407c7e29b30b"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesGini_BAG_L1/model.pkl": {
+        "bytes": 20627,
+        "sha256": "5a2b56735d8b007c1d69977871ec4f880c8ec5d000448bf3930b9e0d45816b59"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesGini_BAG_L1/S1F1/model.pkl": {
+        "bytes": 132217284,
+        "sha256": "959607266c6bf9445b9dcb9a0c1732b0b8c7535a9d45c9ef77b0dcef1e2c7fb7"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesGini_BAG_L1/utils/model_template.pkl": {
+        "bytes": 868,
+        "sha256": "201d6da185453137686cdef55661129b4ece10aa32e627f25674707ee22901be"
+      },
+      "MetalNet_AutogluonModels/models/ExtraTreesGini_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "c55d5b9989f85e779d58d6f7c70de4853899c01af979750cbce49cd77030cde8"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsDist_BAG_L1/model.pkl": {
+        "bytes": 18654,
+        "sha256": "769edf80df2bd608d0d8e96bf80ee002f7ca85de895dc84a64b2434baf0ca2b3"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsDist_BAG_L1/S1F1/model.pkl": {
+        "bytes": 190055891,
+        "sha256": "2bafd11fbd3f2122f2e8e4aaad2b133472933531087438efafd4e163621f1fba"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsDist_BAG_L1/utils/model_template.pkl": {
+        "bytes": 831,
+        "sha256": "2b7c3074f3dcd6dbc1ba0e0646f47c251d55ea19f2a8fece1f3dc25e24b8cfe2"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsDist_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "ff79eac190f32f6e93bc2b319367052f864b6e93dcf4b0d1b4804290d6872148"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsUnif_BAG_L1/model.pkl": {
+        "bytes": 18654,
+        "sha256": "5a20983c4a013903fb4dc1ec1568cf4d6fb0c34a3d71b3cfe4baadce67b3efbe"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsUnif_BAG_L1/S1F1/model.pkl": {
+        "bytes": 190055890,
+        "sha256": "c6e111becd1cbd80a6f0337bcfbb916e447c5bf82da8fb3420ba0bf5f00afa39"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsUnif_BAG_L1/utils/model_template.pkl": {
+        "bytes": 830,
+        "sha256": "ed6f2797f240904bf84b39465ae55fb1ddb504a0efba3ba5e9b25a93b6e82c70"
+      },
+      "MetalNet_AutogluonModels/models/KNeighborsUnif_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "cf33c47fcfed1457276156d184ca824517747146cfa9e9333a4707c760e3003a"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/model.pkl": {
+        "bytes": 19008,
+        "sha256": "b9fce623310940446c26c99ccca8f54d96d308c5fdd3f406cf1e31707d0d146a"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F1/model.pkl": {
+        "bytes": 7135675,
+        "sha256": "c0362567b7f369e60239e07f3d7914298616954885d65b558a7d3c59e5a01346"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F2/model.pkl": {
+        "bytes": 4021062,
+        "sha256": "8196c2f5777fde88a75e27ae0607fc32738dad9b8dfb0b4e351e93cf0991e099"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F3/model.pkl": {
+        "bytes": 4959646,
+        "sha256": "0813e711bd9b7f48e194bfa39fac20bcfedd84d1d086b78cdfd247431f9bf2de"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F4/model.pkl": {
+        "bytes": 2247708,
+        "sha256": "8c72d964992c2ddac5d55294c85523e1eae4acbe37ec0ce92555c0545b2435c7"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F5/model.pkl": {
+        "bytes": 11195069,
+        "sha256": "3859d283b3f08943fb4c00a77d512db76cba99cb9e1076fd5257231e9e450821"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F6/model.pkl": {
+        "bytes": 3665136,
+        "sha256": "ba005ef458db5bee8d09078d67d8fc819a5087a5253a31dbf319616254bd518b"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F7/model.pkl": {
+        "bytes": 4591512,
+        "sha256": "4034521e1d4546eab537bd7da2e659bcd2a80b09b00bda0a7dac2224f49d8cae"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/S1F8/model.pkl": {
+        "bytes": 4404818,
+        "sha256": "36620767595230f0f5dae5608c58f883c2ca4cc7cc71b6193438e466538bf6f1"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/utils/model_template.pkl": {
+        "bytes": 862,
+        "sha256": "84c0ff5c8d96059d2d644227b6301577b6bc57976d31ff4890e175ef9502b79e"
+      },
+      "MetalNet_AutogluonModels/models/LightGBM_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "35c4294ac62ecf2a92032109eebadd38d285dcfd73d15a84a324c36ca7eb7a24"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/model.pkl": {
+        "bytes": 20901,
+        "sha256": "5611ed1dc1ba3e90dffb9ca4ca4e7511cc5cbb25a186b313ddbd8712910b29df"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F1/model.pkl": {
+        "bytes": 22454872,
+        "sha256": "d6b6e1eda3c9a74005a87dc9594848d3580b7f4d1824c6da02ebee8dbc769a12"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F2/model.pkl": {
+        "bytes": 23182448,
+        "sha256": "904a131fe60d7a9a76c1d7add698e776118c19ba757085d2beb75f6fc7172665"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F3/model.pkl": {
+        "bytes": 24566628,
+        "sha256": "3796ff00e038b8f489f3ee322fed9bbdbbf3c99b310821ef66326e27a93de36a"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F4/model.pkl": {
+        "bytes": 18175856,
+        "sha256": "3a8374fad61b824571b71c398ee928336df8a9caa27ea163da20b30ad20725f5"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F5/model.pkl": {
+        "bytes": 24173094,
+        "sha256": "75f26c4c0a0bceee0910a2c3a93008bfd843071e5405fc15f859f74d2664f3ca"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F6/model.pkl": {
+        "bytes": 19419412,
+        "sha256": "a12a9028e7be3a4ec4806fe7b63f1dee6f59ebc008f8fc16ed732b707e909b9a"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F7/model.pkl": {
+        "bytes": 20119249,
+        "sha256": "0c8184793eaf5c2399dbfe754e70e8445c520f324905e06ddd201169d4486346"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F8/model.pkl": {
+        "bytes": 22447933,
+        "sha256": "746da7d1a846836edab05fcd88b42c87b1655feda5370aa46d92b3f0680429bf"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/utils/model_template.pkl": {
+        "bytes": 953,
+        "sha256": "bcad0141b60150b95573e3c6360a3e9d3f14d096af2a0101bfcd20a31e79364e"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMLarge_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "17518e95f1ad80d7400bba71885d52332054076f7aee23515fa00edc8396e8d1"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/model.pkl": {
+        "bytes": 19012,
+        "sha256": "db51e5618c90864d89f9ec1f2f5531a320425597f0d8a2f73bd76c92642e7abe"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F1/model.pkl": {
+        "bytes": 20544808,
+        "sha256": "d46d53467d25f9dabea140a5e6f2fc7fc0901c2882ae31650002c7d087b74a92"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F2/model.pkl": {
+        "bytes": 5493555,
+        "sha256": "e9a0f9f656405ce991d3494875afb5ecc278810272177f773183692557e788e7"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F3/model.pkl": {
+        "bytes": 3723897,
+        "sha256": "841e7b252e600c31ccfef1e909a76000e3237af2c841443fe9bd876036f1c211"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F4/model.pkl": {
+        "bytes": 1712081,
+        "sha256": "9038a55a1054d5846918c2f649b9a813db90cb5f4481688aedc31cec9c9ca4ad"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F5/model.pkl": {
+        "bytes": 17442063,
+        "sha256": "b1e47335d59ede7c6d68aea079795206ea7880340a12ba13f839f06d1599b83e"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F6/model.pkl": {
+        "bytes": 4553201,
+        "sha256": "b4afc9a2918043892516d193849d6989df78e920b758ccab48eb987f299c6f2b"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F7/model.pkl": {
+        "bytes": 20346642,
+        "sha256": "57ef9b94fd76fc9af6c40dbfaef5e838066c63ddda4a2ec8fc45b261997af2c9"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/S1F8/model.pkl": {
+        "bytes": 13962458,
+        "sha256": "837ac3e518a4cd8a213dd764441294433118c82a9795a073bc24065a166d8e5f"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/utils/model_template.pkl": {
+        "bytes": 878,
+        "sha256": "6047835ff298720c3e5428dcc21dbd638ddd59caeef4e4e36f8e346360b924ae"
+      },
+      "MetalNet_AutogluonModels/models/LightGBMXT_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "7c06a275922e88e301eced1e2709abedb32266c9853b12f65551cc9ac29d612a"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/model.pkl": {
+        "bytes": 20965,
+        "sha256": "1eab2c7952c9208b220b1ba038d042882c56c7bd915a0ea79c9753f5c1586e02"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F1/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "c1a6c9df983bb5dc465735cc2ccebfcc318400d23973820854d7f642a79aef0c"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F1/model.pkl": {
+        "bytes": 80557,
+        "sha256": "67dacb669fbcfd0b777eb303ab8594529d1bf03c820a97b91c2383126c352a3a"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F2/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "e2e36f9e827167d5a6a81f8528b92a3b8bab9d7139b567d3c2571478b1ff8e79"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F2/model.pkl": {
+        "bytes": 80557,
+        "sha256": "5ec93a2116a2199b772ee300579aae9ece10d2f9c84a4821b4b42ad0c4b8ff80"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F3/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "c38ab4a41840aa377a620f1e26404a22d8fb6f34c3cae354a0295ec29fda0991"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F3/model.pkl": {
+        "bytes": 80557,
+        "sha256": "6303100b34ba549535e8976d50f14b8d48c5a3c73a5ff6c53f2e64ddd55c8138"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F4/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "e120806f9cc0305006d09f34c94585b138271176bdedefe09d608dc0ff7f4572"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F4/model.pkl": {
+        "bytes": 80557,
+        "sha256": "c1c1fd52a41e55d8c2acc42d04fd443c3a57b6241e71d8ffa95f0ace9bb33322"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F5/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "f2fbe7a56e1f0e25e4f81ae5904683f86496037aad1b2ab031187816b36a2d40"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F5/model.pkl": {
+        "bytes": 80557,
+        "sha256": "bd88b61d9d3833fe8a917eac8db695649ace20d0fc87ec6550b6f008e2c23934"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F6/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "1fe670f5878d6117ec6958cf5e10422db842a85ffa378326cb6087b477816dad"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F6/model.pkl": {
+        "bytes": 80557,
+        "sha256": "480a9f9a1ecc0f4c5474b62488b4fc2b3fcde62d86715bcc5cebe9a7c8518b23"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F7/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "c6f5d2aa79b48d54d58130c49696fd313f221490c2c12212900dfcd1a491a6fe"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F7/model.pkl": {
+        "bytes": 80557,
+        "sha256": "b87282eefb39a61acbd2afca52669f9f8403d7ce3fdcbf6ed2077016b73f1949"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F8/model-internals.pkl": {
+        "bytes": 1445347,
+        "sha256": "1525c96cecbbe1bc1733023bd311fc56997a3edb7f50340ecdff930384dab663"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F8/model.pkl": {
+        "bytes": 80557,
+        "sha256": "f4ea5497a92ad2e3644506c559c37f2f127fa6224bd65d2a1a3804260816e028"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/utils/model_template.pkl": {
+        "bytes": 965,
+        "sha256": "2694f71343077905a97b481ebf308c9d95be7d37d595a6cfddbb13509dbfd24e"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetFastAI_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "81a8010b7abf9c809de017c10012a5b6c169da5ed184bb3b6ca971df34e59fbd"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/model.pkl": {
+        "bytes": 20976,
+        "sha256": "2128e2bc88b1d4828728a69b6992bb99d7dd4e3748561e25acb87ee036cfecd8"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F1/model.pkl": {
+        "bytes": 971654,
+        "sha256": "077e9319c0eca9c4c156f7d9e0991197d277e55133387fdb999d5bf8d2df48c1"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F2/model.pkl": {
+        "bytes": 971648,
+        "sha256": "5614e9459b03a1cc3be43e81e92e51f941785ca89da1479c1dbf3a9ba9298083"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F3/model.pkl": {
+        "bytes": 971652,
+        "sha256": "1bd1a9fc30d6a5fe2f3cc3e43c21d013e9ac6850c7f4ebad1bcf7ad7a55277d9"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F4/model.pkl": {
+        "bytes": 971650,
+        "sha256": "37043594679d8b47fbae4549a323fa6ceac64536c01fb5df3577e3568741dc5e"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F5/model.pkl": {
+        "bytes": 971652,
+        "sha256": "608beb6da15df02210441a08fc5d5c3f83166eafded89be9e5ce801da0aa7790"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F6/model.pkl": {
+        "bytes": 971652,
+        "sha256": "0afac945c22de577b2990c71e78ff9653339f122388fe56c3b40cbf1d09a2fe0"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F7/model.pkl": {
+        "bytes": 971654,
+        "sha256": "3894a13252bd1316981d64eb6eb79aeb2223de8d17ca8bb6c3d4b3633125144d"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F8/model.pkl": {
+        "bytes": 971652,
+        "sha256": "d42a50dbd2723e138110e7cda17d5df5fe826027769ac416aa4c6f629dc82b4d"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/utils/model_template.pkl": {
+        "bytes": 1037,
+        "sha256": "85863e38a5d96a0d7f8c964424cee76f7169870871722635112a00a7b2c29f3e"
+      },
+      "MetalNet_AutogluonModels/models/NeuralNetTorch_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "b215fcefb84538b0daebdce0e7abc8d58b59c686a8a06134f102fda105a12742"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestEntr_BAG_L1/model.pkl": {
+        "bytes": 20631,
+        "sha256": "8726aa2ccb2b32b96ba76242d71fa0099a4a8b2a3f22ac2c86947bbfa39c6dec"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestEntr_BAG_L1/S1F1/model.pkl": {
+        "bytes": 63124559,
+        "sha256": "48523dc1a69bad4176e3765cdd1af115d6e9b3422ebb21edeb5c414f57e18098"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestEntr_BAG_L1/utils/model_template.pkl": {
+        "bytes": 871,
+        "sha256": "054fa641f6e15b7075bf1d029051fdadadb011c65ead2ce6a48ae42bafe1feb0"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestEntr_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "6b4deae9e5a4af51b9a146a524f21cd3a4ebd60401f4b9d9b4b79c7e1f7d8ac5"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestGini_BAG_L1/model.pkl": {
+        "bytes": 18664,
+        "sha256": "8a135ed94f303a4a7ac9a2ba97901833a893ac98b7f098c859fc44f2c5d54aa8"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestGini_BAG_L1/S1F1/model.pkl": {
+        "bytes": 74200723,
+        "sha256": "cf8fb062d6fe555dcb03f41812b67c79071bd187772a5cf302ca6b241f81d4b8"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestGini_BAG_L1/utils/model_template.pkl": {
+        "bytes": 868,
+        "sha256": "f555476f54cd49c802a292bea33c0d6414f12aaaf0491a4eaaa146b0ebdc8f49"
+      },
+      "MetalNet_AutogluonModels/models/RandomForestGini_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "978af8a15a2e1a742937e6610122c1eb4125c7abecce0910f5bd46fd36cf6a5f"
+      },
+      "MetalNet_AutogluonModels/models/trainer.pkl": {
+        "bytes": 16695,
+        "sha256": "ac989e989293a6a17888a3465e87a033240fdcbc973e40696f25452a650ca61a"
+      },
+      "MetalNet_AutogluonModels/models/WeightedEnsemble_L2/model.pkl": {
+        "bytes": 10851,
+        "sha256": "68532ff9c4733f4b0219ba45d61c42660d3727acb555d19aa1d87ee1546f5f79"
+      },
+      "MetalNet_AutogluonModels/models/WeightedEnsemble_L2/utils/model_template.pkl": {
+        "bytes": 992,
+        "sha256": "177cdca84286c0c4392dc681a4a913aae9681a2d2ca14135c41c003cf3f13a0b"
+      },
+      "MetalNet_AutogluonModels/models/WeightedEnsemble_L2/utils/oof.pkl": {
+        "bytes": 67484,
+        "sha256": "6c711e3295ce4613f1a4b6d5b7216950e29b68ea77d6fc95a73b53532df4939a"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/model.pkl": {
+        "bytes": 20901,
+        "sha256": "9a69e3033df7abee4b4c5e3a602ab4d8dba5f78c58aede8fe643ba6d83d30f9b"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F1/model.pkl": {
+        "bytes": 42203,
+        "sha256": "46d56085b7352e9f361c289ca32f71e7585424badaf1d30736c7b06275540f83"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F1/xgb.ubj": {
+        "bytes": 2637247,
+        "sha256": "dbda33ef719a467f95968213929a01783a8142940f5fc6cb49860e0c9d534e78"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F2/model.pkl": {
+        "bytes": 42203,
+        "sha256": "f340ebdffe7e9f096444b53fb5d6071eb653b7012082336c2cc7316593b33173"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F2/xgb.ubj": {
+        "bytes": 1569803,
+        "sha256": "13e23f3a33fe5f6efe6d48ed3388befc21bcafa75ff87981ff6f7aa8d79ae021"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F3/model.pkl": {
+        "bytes": 42203,
+        "sha256": "1acfeb2036946502b9b61261ff5dbdd67b14a4275f23ea1b0bb943c7ff8a8200"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F3/xgb.ubj": {
+        "bytes": 3084357,
+        "sha256": "e919fc745f09c08007ffcad6f650ebf5bc3e6992beab87717ca676f57a86ef91"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F4/model.pkl": {
+        "bytes": 42203,
+        "sha256": "51f88d84ff335a1de9b467b30118b964809b17c9872c7cc19acc1c6e64e547a3"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F4/xgb.ubj": {
+        "bytes": 3757476,
+        "sha256": "14a96e68ae806f33a39f57f4a20c64b46e81edd1849ac017914b16c382d56691"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F5/model.pkl": {
+        "bytes": 42203,
+        "sha256": "7a7a9bc4108ad0e2817a322f1fcd5f25a9c2da5f9eb2bdd75d938753135826f8"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F5/xgb.ubj": {
+        "bytes": 6013397,
+        "sha256": "d5460db0f60374e863e5abb364a4a829e3e340efc71c96c849690007637ceae2"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F6/model.pkl": {
+        "bytes": 42203,
+        "sha256": "a3c345c3b5e4d9b0cb66b1ee5ea8d940bb5e5666c2da286c1c99e43220d2cbaa"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F6/xgb.ubj": {
+        "bytes": 5183361,
+        "sha256": "7055643c160a1b02687ba82ca539e8a8cb5f0f33f681bd968ffaf60e8bcbf365"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F7/model.pkl": {
+        "bytes": 42203,
+        "sha256": "0b83416879c9fb660ecd20b3b3957fc8c1d00171822ed04cb5b377c7c156540d"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F7/xgb.ubj": {
+        "bytes": 1968003,
+        "sha256": "628e45c955ba0ead599fa2944c54e816589fd70d966adbbd36f564c1fdad9ac2"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F8/model.pkl": {
+        "bytes": 42203,
+        "sha256": "fcd39fcd00ced37eff1a5a38de527f286748c71a5887bcc60046a69111fd2f9e"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/S1F8/xgb.ubj": {
+        "bytes": 2670650,
+        "sha256": "34bceebf28416d2fe3778ecc56da7931be1a4c75c2add036f4a8829345549685"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/utils/model_template.pkl": {
+        "bytes": 847,
+        "sha256": "00cb405e3ee3f7ceb2c1eaa85cea49d5f16ce6d631675961b61f3dfd2aca8391"
+      },
+      "MetalNet_AutogluonModels/models/XGBoost_BAG_L1/utils/oof.pkl": {
+        "bytes": 185568,
+        "sha256": "f37237c99844090a5f5260d1d11b692e50b14d7bbe888b4e27894e1dc47fe782"
+      },
+      "MetalNet_AutogluonModels/predictor.pkl": {
+        "bytes": 765,
+        "sha256": "93b2ddb6756965c404e5a9973adc262e8f5b9958af8db2f6f3b8e703c066132c"
+      },
+      "MetalNet_AutogluonModels/utils/attr/CatBoost_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "3a707bfc451835f66f16b1ba4ea515c90f291629b4d2f0ace1871b8c0950dbaf"
+      },
+      "MetalNet_AutogluonModels/utils/attr/ExtraTreesEntr_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "0754cbaee455b866523a53e4397888cba09e6116c23777a5cea6fe577d2e0dda"
+      },
+      "MetalNet_AutogluonModels/utils/attr/ExtraTreesGini_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "657b3a3094f57df424f27f0e4ca62a130ba5c13df6d9afb2744438504721688b"
+      },
+      "MetalNet_AutogluonModels/utils/attr/KNeighborsDist_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "7803194fa5af2f7e62f668aead6504e05319fb944cc47ee10b053464dc8e170c"
+      },
+      "MetalNet_AutogluonModels/utils/attr/KNeighborsUnif_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "15df81c68943f92bd9a52fedc0ae03d53663c15505bd70f78080dbf5fab1a611"
+      },
+      "MetalNet_AutogluonModels/utils/attr/LightGBM_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "53e5f24283cd381910825115565b001fdceb1f091f75e7216c786387e99d1be9"
+      },
+      "MetalNet_AutogluonModels/utils/attr/LightGBMLarge_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "26da565877ec92cf6dac3ce068ecdd8ae4cf1e21983317ed3c2702b0938c3cb7"
+      },
+      "MetalNet_AutogluonModels/utils/attr/LightGBMXT_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "39d574a5c98ac16208a3c6bc0aec7e55e2bb819cf5e66bdbc7aa7fdeb277b087"
+      },
+      "MetalNet_AutogluonModels/utils/attr/NeuralNetFastAI_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "6064cf21a306cbc9419fad84126a90099ee688e2ae3660941b6bfeef4e5cebd0"
+      },
+      "MetalNet_AutogluonModels/utils/attr/NeuralNetTorch_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "4cd59ca2a2927b78dd8a325cc395ce12020f38e8de17da1021569ea7087077e3"
+      },
+      "MetalNet_AutogluonModels/utils/attr/RandomForestEntr_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "bfa26db962cb29af7a48df28961bcab1d207b170ba10e6fcd34b6eb31a06e5eb"
+      },
+      "MetalNet_AutogluonModels/utils/attr/RandomForestGini_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "773e5e8a7987d1c671a37203667c9f17e2708e634f6da4f99b02224a8978a770"
+      },
+      "MetalNet_AutogluonModels/utils/attr/XGBoost_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 53923,
+        "sha256": "595998884948122f19171d89f9b73a65ba77836b8eac1e0683140579ead45187"
+      },
+      "MetalNet_AutogluonModels/utils/data/X.pkl": {
+        "bytes": 189745482,
+        "sha256": "e36dd38139f4a8f3ab09ad495c98cfccd3010c1de54de0638da9a8b6a8fef839"
+      },
+      "MetalNet_AutogluonModels/utils/data/X_val.pkl": {
+        "bytes": 68836682,
+        "sha256": "0f6402128e4ca740fa83f4110dfd9a037e86f856a06c5371869dbe554348b535"
+      },
+      "MetalNet_AutogluonModels/utils/data/y.pkl": {
+        "bytes": 37673,
+        "sha256": "381e25f7df6d0b46dd6b0fcc5f9b817b7ddb8d21987fd9c36e31a7dcffbc96f1"
+      },
+      "MetalNet_AutogluonModels/utils/data/y_val.pkl": {
+        "bytes": 14058,
+        "sha256": "82c3bdb04ffeeb336ef8d1b922965ad876a9385fe26bd2df48842f348228c7f0"
+      }
+    },
+    "model_2.zip": {
+      "MetalNet_metal_type_AutogluonModels/__version__": {
+        "bytes": 5,
+        "sha256": "dd95472b8c0a81c48adabbe42d451bc1343dade7d15ad83263df0f77a66b20ff"
+      },
+      "MetalNet_metal_type_AutogluonModels/learner.pkl": {
+        "bytes": 463158,
+        "sha256": "30dfda93c830872e134ad15dd18260b2764b39c043937fc837ee260ab5f8bf12"
+      },
+      "MetalNet_metal_type_AutogluonModels/metadata.json": {
+        "bytes": 4006,
+        "sha256": "13088946b1ab408f248be8d82b2f81cc3f677094ffccbbb56bfbbdb3a08375df"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/model.pkl": {
+        "bytes": 21006,
+        "sha256": "3784bd7a6ab0869e5fb493f9f622b965ce742aeaaf3bd91d3c019fece7523774"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F1/model.pkl": {
+        "bytes": 62441896,
+        "sha256": "289a6acbba9467bcc58ed880437a365287f36d3e5388325102fe0a6c2caa2fe9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F2/model.pkl": {
+        "bytes": 62361048,
+        "sha256": "c3ff96a19ef348a788a472db98e9516e522c78f1c3b1b22ffa0d4535a4f969b3"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F3/model.pkl": {
+        "bytes": 62277509,
+        "sha256": "0ed67221f69e112deb84acb913eb8bbce4687d8275a7374220b53d9070fc04fb"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F4/model.pkl": {
+        "bytes": 62433325,
+        "sha256": "94b7064d7fe93350380f1b6fd6b1b9851a466b4346044523c0c743e49236df7c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F5/model.pkl": {
+        "bytes": 62333373,
+        "sha256": "8a1998c489a7c8df7dafaf1e4437a3a56dbae23b2a3a8b194bb84e83a8b99c38"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F6/model.pkl": {
+        "bytes": 61210485,
+        "sha256": "dcc1862e19309d9d768e7498b4fd680c57d833de728070a23f91b6296434c747"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F7/model.pkl": {
+        "bytes": 62067829,
+        "sha256": "67683071de29c141ae98b0ae882c6f5aa818bc5cebc004fa973f0e9c4dde99ec"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/S1F8/model.pkl": {
+        "bytes": 59744709,
+        "sha256": "04b787b5cf1c7c5fb011459cee42fef930cc41c24b2acb51f7632f01f8b1c54d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/utils/model_template.pkl": {
+        "bytes": 930,
+        "sha256": "970bcaacb6871b33f5571e7987d33d5e99cfe64d99155df5fd3915e6b4ddbcf1"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "5a7393087e95b646f15aa540b9771c87bc5dd0b795b9801a61dd94447f45bfed"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/model.pkl": {
+        "bytes": 40509,
+        "sha256": "85922e117e4cfb3e3974d9a4e46755d83838d4d3680ba733e53a829d060d3bd3"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F1/model.pkl": {
+        "bytes": 6270995,
+        "sha256": "978a6ea5db391f42b9dd61b5d3ff423505b9c4af411d9f20a1cec00f474a52f2"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F2/model.pkl": {
+        "bytes": 5941843,
+        "sha256": "6602e8dffdd8f86c968dc865be4f770934f1e827effc5ab56864a0b8d1b66692"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F3/model.pkl": {
+        "bytes": 3610992,
+        "sha256": "8c88d129084f1a933a9781ea81d3900a48fe1f644df0d8be077c6f526d9ac7e9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F4/model.pkl": {
+        "bytes": 5923176,
+        "sha256": "8c99e9592ffee3317d52c52b42774e3676eda654bad053ed87ff24b29428cd80"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F5/model.pkl": {
+        "bytes": 8656680,
+        "sha256": "450f2497b815848dc96b4ca900d17e03d694d1061c2e31f7379cd15b0e5c5977"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F6/model.pkl": {
+        "bytes": 11482632,
+        "sha256": "c8619f4cd8549c5a2b21fc4e2b5dfdf0ef9e66bfdcbe748d02a0698d5ff6e74e"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F7/model.pkl": {
+        "bytes": 6413976,
+        "sha256": "c3a66eb3b07dd9d68ccf32b1f93f34576987b3e598044e1a2992f9f2f29ebb6b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/S1F8/model.pkl": {
+        "bytes": 8091232,
+        "sha256": "f2b5c4a54c24e21c3f9c47b3e3638399e492af41e51fa0d7dde03d0bb129b082"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/utils/model_template.pkl": {
+        "bytes": 930,
+        "sha256": "970bcaacb6871b33f5571e7987d33d5e99cfe64d99155df5fd3915e6b4ddbcf1"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/CatBoost_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "1e869ac71d7eeaa6146bc19f3bd0f3c167f98249380d83cd755c8b0a2942e32a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L1/model.pkl": {
+        "bytes": 20727,
+        "sha256": "346d94c7f823e40886aa0cece12c1b7429b15a22b31afd243fe99be61d2dd127"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L1/S1F1/model.pkl": {
+        "bytes": 205015167,
+        "sha256": "21eb6bd1b0e2d77be41eb98cd251af75a0fc250eaa6bbcd2f8a632fc0c7867b0"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L1/utils/model_template.pkl": {
+        "bytes": 974,
+        "sha256": "b91fc909ed9dcc73fb9fa26dd2e0b491f819ac46f97c1d39b531b64d7022fe30"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "0dec495c9a2fa0c69274d33ef6e8e6ca2c6737d7c9d117aa3de9e372a13b0208"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L2/model.pkl": {
+        "bytes": 40158,
+        "sha256": "ec03dc4b4afb16812975005485aa7ec67d4331ee550839fbef33b6c193355f6f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L2/S1F1/model.pkl": {
+        "bytes": 64243188,
+        "sha256": "1949a8cc937fb2bb4b2240fd4f52c7af16cc544b6d6de9002a2ccb8582578d7c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L2/utils/model_template.pkl": {
+        "bytes": 974,
+        "sha256": "b91fc909ed9dcc73fb9fa26dd2e0b491f819ac46f97c1d39b531b64d7022fe30"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesEntr_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "8ec595b41c8eb15b891f8a4aa8e02c90cf4973b8b38da66a5ae4988bb9db868d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L1/model.pkl": {
+        "bytes": 20727,
+        "sha256": "081901e59e773feee953ae9b398eaa9f2ae243d1316dcd5e97460ae84cbff6f3"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L1/S1F1/model.pkl": {
+        "bytes": 214748695,
+        "sha256": "505b7f7a5727dbd8ef3623b2c3aafa0391ab02a5ede60bded2e0f68508743b3a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L1/utils/model_template.pkl": {
+        "bytes": 971,
+        "sha256": "321170a64e05db1fa67237f2db6a75c0bbdfa14f34abd0c2a347ef3c62a5edcd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "22c6ff87bd7476ae8c4b5a8a6b568c6261b2d1da739366ec834bf5651582b1d4"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L2/model.pkl": {
+        "bytes": 40158,
+        "sha256": "880132a76beeb303b4364db341440321f8931a22be289dc3bb4f7bc7a40a6ea4"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L2/S1F1/model.pkl": {
+        "bytes": 65047843,
+        "sha256": "5b6ae58d21ec3b67e1c5391f20a5d8864fe9108343dd89a5e5efff615993df4d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L2/utils/model_template.pkl": {
+        "bytes": 971,
+        "sha256": "321170a64e05db1fa67237f2db6a75c0bbdfa14f34abd0c2a347ef3c62a5edcd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/ExtraTreesGini_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "1a82264cc4e57a5d91759f51b65a34eeffc29c5bebe4b89d22d5942b054b78e7"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsDist_BAG_L1/model.pkl": {
+        "bytes": 18784,
+        "sha256": "ec842b19184fd496cb1c7a2902c1a7966d6b69b5e752afe9eb72c373bcc33f40"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsDist_BAG_L1/S1F1/model.pkl": {
+        "bytes": 89629281,
+        "sha256": "6d7ee06e58dfa3f0da7026db1f6e3e77692ddab9da4888dfb3d75939f1292021"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsDist_BAG_L1/utils/model_template.pkl": {
+        "bytes": 934,
+        "sha256": "bbfdfa7389f330d078ec26733f259e25325de877427b2478e4956b5519638dd4"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsDist_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "47ad92d52290c8d67521b2e7c2adfe74701e3f12af831f6650e0a088079a4dc8"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsUnif_BAG_L1/model.pkl": {
+        "bytes": 18784,
+        "sha256": "50d97bd6e7d09b80b06b9f815f4a274b24f4715d946ca0d1f49dbad483fcf0f1"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsUnif_BAG_L1/S1F1/model.pkl": {
+        "bytes": 89629280,
+        "sha256": "88c9ef0f7ba5624ef1ebc23ae3a5c438e50b3c96f188d662194df986ffa394e7"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsUnif_BAG_L1/utils/model_template.pkl": {
+        "bytes": 933,
+        "sha256": "06830508444caa70eacc00b37a8e1dca51e0c80559fb97e0abccf28c1b6ceae2"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/KNeighborsUnif_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "d6126d9b7120c2a8e95b888ea4b3e5a4711ba5438a8c8c7b05084480ac236c47"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/model.pkl": {
+        "bytes": 19138,
+        "sha256": "954a43330ac39250671f049c4148428f024e43f0b715eb10913d90f43c3b03cd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F1/model.pkl": {
+        "bytes": 15899221,
+        "sha256": "d058ef5124de5b9a2420ade2e701ad46432848b94971c1861a1cee824b3c3f33"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F2/model.pkl": {
+        "bytes": 15558125,
+        "sha256": "ff7ebb31782bce33ca84d0d8d5c8313da58a1d4610b6aa09c321d55d89037ebc"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F3/model.pkl": {
+        "bytes": 16623925,
+        "sha256": "8fe27f01dd0f64f206ed16e3e33d45961dfa7d77db725368902587fc9551ff9a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F4/model.pkl": {
+        "bytes": 19179060,
+        "sha256": "bf956e95d367261023dcc4cb9e0b8a7ca5b056a3af1eb1d4e49e4155e0ca4cf0"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F5/model.pkl": {
+        "bytes": 15190210,
+        "sha256": "e4552e1e7b45d90f753abf4f0a7e0a8464388dcf3431a291a0ba35b232f432c6"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F6/model.pkl": {
+        "bytes": 15825167,
+        "sha256": "14e8330d4f428891def4baa9885310b3be8f96cd2a7b84b7ed5cfb56ea0b3855"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F7/model.pkl": {
+        "bytes": 14360045,
+        "sha256": "a4bc52732258a94a7fcabcc0118137fa60d5cae9dc624c7bf347806e78dc4530"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/S1F8/model.pkl": {
+        "bytes": 15758402,
+        "sha256": "1e79a87a07d83ea194cd77c03b6ba466d39e4b0dc0513ea3b908a3c6df08480a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/utils/model_template.pkl": {
+        "bytes": 965,
+        "sha256": "a0979db6cb9bdbda86e6e1d32187c8a215a1900d23eb8560758e021c346b0cfa"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "4cd9ca16e4f66172ece3607dd5dd5e346bce24506872e339d8c8f9ddc8a14dae"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/model.pkl": {
+        "bytes": 40494,
+        "sha256": "b99ae8509026ef3528c46087ef004869513c6c8566e721ac1296d11afd75a4be"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F1/model.pkl": {
+        "bytes": 1223069,
+        "sha256": "c190b05c0f528d7da72c430d176096f0424d4849118986abd173457f8c03b723"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F2/model.pkl": {
+        "bytes": 4901836,
+        "sha256": "6517b51d7f652f9b89401b11086dd1b9b24be625326011d5585e48aad24e0304"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F3/model.pkl": {
+        "bytes": 1066264,
+        "sha256": "c8ba91701e4967869da76818ac908ecfaebec3c585de0035542d580f5ab19403"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F4/model.pkl": {
+        "bytes": 6684749,
+        "sha256": "e60c0305fd8e2201f7c2f1625d3b8e7a6de269f55c4c064deb23ab6bf8924968"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F5/model.pkl": {
+        "bytes": 6560884,
+        "sha256": "544e0db888a4543a3c364041fd56630acf786a9c26425a94b6ea502848ee6fec"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F6/model.pkl": {
+        "bytes": 6418222,
+        "sha256": "3207794ffb1f1244e351b052cf37d2a4a33c2da5514441f0ea5214d918a5826d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F7/model.pkl": {
+        "bytes": 3753626,
+        "sha256": "c7bff883494fa483b027a31a12b8a9929921646705b581031e993c884dfb2afa"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/S1F8/model.pkl": {
+        "bytes": 5982871,
+        "sha256": "0d1786f12af150ab5c09ccd6ef923514b6fe02005335704a9db09e18d0411abb"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/utils/model_template.pkl": {
+        "bytes": 965,
+        "sha256": "a0979db6cb9bdbda86e6e1d32187c8a215a1900d23eb8560758e021c346b0cfa"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBM_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "5f4bad769d7ccb8bf71cca893a4a410054d9f09c999a654485464a7d88cfcd8c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/model.pkl": {
+        "bytes": 21001,
+        "sha256": "8530c743fe5b80fa81a29b5332b17b1ee73a499fcba963647f571bcb14e14228"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F1/model.pkl": {
+        "bytes": 49502985,
+        "sha256": "c6407fcfdc52629ea7cd1d479e8106d0f12262fb7dfe2b574a8cb57b6d6cc132"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F2/model.pkl": {
+        "bytes": 43955933,
+        "sha256": "33d9f8f0dcb92367c94fc6294365f4177d42af8479ca04b48de6e8b0532d0811"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F3/model.pkl": {
+        "bytes": 45385104,
+        "sha256": "5cc7f6d58321ab9d315807911d8a1097b818e0a33eac6e98a110d15e4b94d39c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F4/model.pkl": {
+        "bytes": 41490159,
+        "sha256": "7b935e41dbb4a17135b7e5f5504538482fdc2ac2d385b266a868c9d00217ae28"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F5/model.pkl": {
+        "bytes": 42130911,
+        "sha256": "1fd68458a8331308738d1dd003019c7970edb3a96a79c0a88391872734eca5b2"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F6/model.pkl": {
+        "bytes": 46613850,
+        "sha256": "17098cb7d7ec43b39100b619a9bfcf2974a2b87debd09b1812c5f6dd3e4d81e0"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F7/model.pkl": {
+        "bytes": 46016684,
+        "sha256": "79597e3244a6360869ac6c9f8e2e7cc358e37ef4ca590d006a1fe8ad6bbf4e09"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/S1F8/model.pkl": {
+        "bytes": 44057621,
+        "sha256": "55ff37ae9c907975fb038f7c0f3b733a560e980c5a3d28b8f306fe83ce260bc9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/utils/model_template.pkl": {
+        "bytes": 1056,
+        "sha256": "b0c33c908bc09c4d64f4f4e7f35307c4eef43e47b9a34c393790c00777a294dd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "39e48b26ba2b01369d2d91297b7af8668357889cb691dafaa8ccb6c911aa4b2c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/model.pkl": {
+        "bytes": 40504,
+        "sha256": "5b3dd8f82398e301ea33151fcc21d180e418152f3a896cec83090c96a1328197"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F1/model.pkl": {
+        "bytes": 30398063,
+        "sha256": "2e91969131b751844a05dbda674255433073bbb1f4ca8c396508a9cc8b12d545"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F2/model.pkl": {
+        "bytes": 30782801,
+        "sha256": "a4bbd1b5824f08fa8dc7d3ce6206c4fc20419a747c41d9df65adbce4e97e506c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F3/model.pkl": {
+        "bytes": 24402988,
+        "sha256": "729f76cbee6e2642eb531c2b9645154ea8a948f6067c10d8d08baaa18ba053af"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F4/model.pkl": {
+        "bytes": 24152970,
+        "sha256": "29a48ddf92ad1f14516bf7d39140420af28b4a7106b7455d4b0e190dc8c47666"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F5/model.pkl": {
+        "bytes": 29316373,
+        "sha256": "9c4a71eef23b572dbb50a92e01c4036d27f83e550806ecc22d6f7c61fc976fd1"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F6/model.pkl": {
+        "bytes": 29907570,
+        "sha256": "7b9643d8afeb80214583aab954fe2b4f21adc1508dec3683ca87b3515a615c05"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F7/model.pkl": {
+        "bytes": 25341548,
+        "sha256": "880f9e3c7c38d13f7dd576b3be5f062502ede6f3c142d765238c5cfe3028ad05"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/S1F8/model.pkl": {
+        "bytes": 29901199,
+        "sha256": "b1650d283e54c11963e6c245dba98a039f47971ec5c5b5aac632b45e8d692eb5"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/utils/model_template.pkl": {
+        "bytes": 1056,
+        "sha256": "b0c33c908bc09c4d64f4f4e7f35307c4eef43e47b9a34c393790c00777a294dd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMLarge_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "a52282626b117bf11b5b40043d444523053daa8d17c03de4a8f0ba86b0ec734e"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/model.pkl": {
+        "bytes": 19142,
+        "sha256": "48c93f1f8539161b942ba456b65b6b7255b35136c4308d83f9c5161aef6ac5e9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F1/model.pkl": {
+        "bytes": 19877274,
+        "sha256": "ab3cd25444bd1fe078f2363f4ff9f9aa6373d93688a520131cf95a784cdebbfd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F2/model.pkl": {
+        "bytes": 21706626,
+        "sha256": "66fbe5281e95970ee53ddee8d92240582e09b31ef5f49a9ece5a9a5b343ebeeb"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F3/model.pkl": {
+        "bytes": 19948090,
+        "sha256": "f740aceca353374f7870b05337b9199e15c17843e583844f4edadb2b06df5667"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F4/model.pkl": {
+        "bytes": 18658316,
+        "sha256": "a64c570b4f615efaa2db5abc8e492a66dcef60096dfdb236db8507d5fc3c4a9d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F5/model.pkl": {
+        "bytes": 22310479,
+        "sha256": "962e111b56ffb28a029c8e7c49a59a79852d19daec8d702936b911c92c769ac3"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F6/model.pkl": {
+        "bytes": 26226391,
+        "sha256": "3e7ee1dadfbcc633b7f754d79ee2f7a61eb26f9af95aeef0a81295486c5ad215"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F7/model.pkl": {
+        "bytes": 24172042,
+        "sha256": "ac9e2234f42e68b29862c62adf9cd09d10d00c0b9de798bc888e47b39fe75fcf"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/S1F8/model.pkl": {
+        "bytes": 26095039,
+        "sha256": "f5770aab05cbacc6216feee4a84b1073e413f431f0df5a95faa1f8e96b7970de"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/utils/model_template.pkl": {
+        "bytes": 981,
+        "sha256": "597b45ea0c55178c19a6abf1d434b9d73bc2932fc4fd9e1504c68e1ea1d809bd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "82ea7831294cd8c3bcce30f6af8ef333a41e3e16192c1e95b43d85d926d72a1a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/model.pkl": {
+        "bytes": 40498,
+        "sha256": "a9bd7060f3ff00b87bdf4b59b5753e23f5fda6295cf056c5490d5f3917e6f466"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F1/model.pkl": {
+        "bytes": 7853912,
+        "sha256": "0ac5b19de476f4dc58b5e3acf2e18c45ae20f6d6933f1b6a513d83ef4abbbba3"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F2/model.pkl": {
+        "bytes": 1068480,
+        "sha256": "d82091e69f25e91eca1e1737f2a5600d2dc3b06922b9a8f3688eb029a227cc62"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F3/model.pkl": {
+        "bytes": 9206941,
+        "sha256": "364378c0dfeb2cc50b7779d09781441e2a182c349b9a20ec4b2c063c574e4cb4"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F4/model.pkl": {
+        "bytes": 5948513,
+        "sha256": "d27f700789482c989084a1b036161b3bfaa3e5bc5827da193bf189970bd1addf"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F5/model.pkl": {
+        "bytes": 7249781,
+        "sha256": "a954d43f1a84ec9a4a5a55faa938a9f446312e24439031cbbb39350a329d9e52"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F6/model.pkl": {
+        "bytes": 9257118,
+        "sha256": "a8c74153af1c426667ba0a8a0b1b8160f186c483749285e7833868904057bf43"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F7/model.pkl": {
+        "bytes": 9197942,
+        "sha256": "f9802b3b89de869579cefc5bfb76e07017db8615f60be91880b189ce6e5fa61c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/S1F8/model.pkl": {
+        "bytes": 1533833,
+        "sha256": "4bf33b402278a0f7a457b04156432c61413d08f3f9cdeaad34d9ff77042fbc5d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/utils/model_template.pkl": {
+        "bytes": 981,
+        "sha256": "597b45ea0c55178c19a6abf1d434b9d73bc2932fc4fd9e1504c68e1ea1d809bd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/LightGBMXT_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "d2da351ace848b14e4766f4049bb9595ca43e6d0dccb30171f398ed14ec9a30b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/model.pkl": {
+        "bytes": 19221,
+        "sha256": "33db44fd08deba243bd953d9f730a7674944a01af92a07f115d51b5fd38099d7"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F1/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "a0d8a673bbfc2a6ef349718f080b03a04694682f7ef664b8bff3947bb83c0d7a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F1/model.pkl": {
+        "bytes": 80660,
+        "sha256": "d4ed80653255a3ee60f04f4c9db1ae1db97a8198c45c6e81528bffd858a78b25"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F2/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "c45dbda532c6ce2476c53c5d993935270f2c1d29a69d767539b72034614ad3fa"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F2/model.pkl": {
+        "bytes": 80660,
+        "sha256": "c18eb3231c5b10478a24a1eea507c1281067658edbd9c7d2746471782c5f92a6"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F3/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "2462e909447f54cbc05059c0e0bf18a4754c1e317b09dcb223b142e9502111ab"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F3/model.pkl": {
+        "bytes": 80660,
+        "sha256": "e7b90267ea28236e89080985c24175842852ccd2a1e8dc3794f1837bc9524556"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F4/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "80547be35c8a74a00d412460f502d6c32610599349c140a91243326cde8ac302"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F4/model.pkl": {
+        "bytes": 80660,
+        "sha256": "7a5bf7f66b9959d5afdf1ec0889e7efe533c077e1829440a888ba0af90559906"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F5/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "fb0a6a00a7906914eb5bfc227f91b4e4637b4f79ffe18c6cc5c4a95c5c1c7f94"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F5/model.pkl": {
+        "bytes": 80660,
+        "sha256": "729f7cacb0d4190c88ba4746694e44ed13ce643f10be991fc3a98de6cf0b9849"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F6/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "4737babf44d895db8a9afdf9dfcc7ec771965e6ce18d0151d69107d181251e9c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F6/model.pkl": {
+        "bytes": 80660,
+        "sha256": "4b3d037782befe6e1db0ca17968a68e1fb05dd52a02fe1a0e844a057f255752e"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F7/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "7987066484200d8a0db2dcfaa3f4b75ccfc64ee72c5432d0aeb82842f718a097"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F7/model.pkl": {
+        "bytes": 80660,
+        "sha256": "e75d77cfab927ba91fd1d598d4d4027ee35274dbb88b0f2e6524a01b1daa2863"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F8/model-internals.pkl": {
+        "bytes": 1312291,
+        "sha256": "6c933b62ca70cb5dd858e47e571af823cd34c43f8f8edc70819abc085a46174b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/S1F8/model.pkl": {
+        "bytes": 80660,
+        "sha256": "145c636feba36870c9bcb41814907b38614f2482bf376a994f4485b2ec6cad2a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/utils/model_template.pkl": {
+        "bytes": 1068,
+        "sha256": "90f23c829c40d67034ae4b5f4e855011007ec8467176823e26fdc3838de0dd29"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "5179914f1615a2172bfd7acefa80ead9b0f0ea94b7ebbaffd8cb702b0d0f0585"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/model.pkl": {
+        "bytes": 40586,
+        "sha256": "27016ae26da925a428eff9ed78b4de39a7dca62183305ba6d8980813621b362b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F1/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "8b9a93378aecbfac1fddd26d77959bed4634a36be5d57ac9bfe503b8dd10e557"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F1/model.pkl": {
+        "bytes": 98246,
+        "sha256": "273e80088e8f9331eeba2abb0d934ddf2fae053b81787edc3b61862a1ad6602e"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F2/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "0b4f5985237cf188d11b7eae762338b43595521705fccc132f0b6355c0b93e96"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F2/model.pkl": {
+        "bytes": 98246,
+        "sha256": "85f7307b31873b284157d8b9e303aed9aec8e3b7cb7e7d72c7f548ca89113951"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F3/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "327a9ec61b20ed95fd38f97962fac4b59e8a99d0a5e68493099611e9e62645a9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F3/model.pkl": {
+        "bytes": 98246,
+        "sha256": "4a91ad07f95e69b67bb228d17cd2728707083478adbe3c46613e300ce7bbfec8"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F4/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "5ad2f9d3617fe6ea7a930839de06c86d3022b4c9177a23ae74c669723c012440"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F4/model.pkl": {
+        "bytes": 98246,
+        "sha256": "75ff44a73311d7db58ab040eb12ab3a6ffb312c81abd70edea7334db667c2548"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F5/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "5b2df6df27c30b10977c46f67cde7c07c08a31a307c330440ad1f5cfa8bcdaed"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F5/model.pkl": {
+        "bytes": 98246,
+        "sha256": "26700fd5bc120300f59ef7bbd5fcc7831754f578fa77449e12e9df89be31c8fd"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F6/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "00a89375524c2b7593296826c1965421e5ec95eb8bb80b0e6d11fe8c32c65a80"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F6/model.pkl": {
+        "bytes": 98246,
+        "sha256": "9cc7d5d8d3b64019ea97b4e9df6fc6b61034db1cb794ac9a2d6ddc17deed490f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F7/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "71b0b9c79a00a94311a8b185f4dff7a7ba83fd52c103a38608d9b58c0b9878e0"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F7/model.pkl": {
+        "bytes": 98246,
+        "sha256": "669ee8fe2cfca71288eb2a36f5bc7cb68dd7503ab00cb17aeb7dd4a9eb2740ea"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F8/model-internals.pkl": {
+        "bytes": 1434147,
+        "sha256": "974a512ac2d341e7fc88c119e1df52d610ca645a5d64e6b36c95ff33b6e07a85"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/S1F8/model.pkl": {
+        "bytes": 98246,
+        "sha256": "a1a7222f255d215b30e8c1a94dc1f426603aeaa2e3b7a40fa29c2d6eeea89c85"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/utils/model_template.pkl": {
+        "bytes": 1068,
+        "sha256": "90f23c829c40d67034ae4b5f4e855011007ec8467176823e26fdc3838de0dd29"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetFastAI_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "db2a1d4f4202dca988c4312edc7934032a13066073663a539a962d2add2250e2"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/model.pkl": {
+        "bytes": 21076,
+        "sha256": "c93bc3d146daa96b373e5ec450e815bf62c55c7e84d253e82a44c8527d67faa6"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F1/model.pkl": {
+        "bytes": 993227,
+        "sha256": "19100aecf9bb3947aac309b29e28d551d538c4070db040631c513c42e86f47a0"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F2/model.pkl": {
+        "bytes": 993219,
+        "sha256": "e09a32fc25bf8b5ee62cfb5dc12579169c99176de5f31944596a06dac147c2a7"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F3/model.pkl": {
+        "bytes": 993227,
+        "sha256": "fb4491f373a45cf0b2041c4a74e06c086c3ddbecffffd064f0b2645fda917c98"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F4/model.pkl": {
+        "bytes": 993223,
+        "sha256": "4996c971f2ba349951c0acc35ab520339822597304773eec856a2d528539aa18"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F5/model.pkl": {
+        "bytes": 993227,
+        "sha256": "5b8c54650bdaa15aa9d0f0efa8c82603649a3028babdfdae3858caef5f20976f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F6/model.pkl": {
+        "bytes": 993225,
+        "sha256": "a04d1df521901b6a481285d1953ba9ff7380783dea81eb23e46345b32a466955"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F7/model.pkl": {
+        "bytes": 993225,
+        "sha256": "1117e2e73b3190bc3449d2f06c05e9b2447c86401dc9f065ee4ac619b25b32d1"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/S1F8/model.pkl": {
+        "bytes": 993227,
+        "sha256": "f0b332703c348aec212adf2f501fa350c6379578fe56494fb71ec5e72ecc997d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/utils/model_template.pkl": {
+        "bytes": 1140,
+        "sha256": "24d192f0fab2f852c71521c2015824d641e72e2c81693686e9d9bc5bf3b65a9b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "e2df648f0adb3d068f85885ff21a3f0c70d4623eeaa6770e4796d58742b16884"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/model.pkl": {
+        "bytes": 40597,
+        "sha256": "d99c951da18aa53ae969bf14220b94919a8d89a97459b7e56d4d62ebc33d28a5"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F1/model.pkl": {
+        "bytes": 2124213,
+        "sha256": "45cc4b52ce2e3b68686fe25589758e97ecca56958c4376780eec9e2cffa5c767"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F2/model.pkl": {
+        "bytes": 2124209,
+        "sha256": "a3837d6085bf189d9db140ae5185c243833fcd9cd8e019e5337afa0de2b0672b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F3/model.pkl": {
+        "bytes": 2124215,
+        "sha256": "20e6eb8829fd44e79774b553a9be0541ce3647e52cadeeb108cbcdc6ce026a94"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F4/model.pkl": {
+        "bytes": 2124211,
+        "sha256": "8d5ce656db9d70ed37cbfe860a32ea4939421170052bc35f4332e01883924ddc"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F5/model.pkl": {
+        "bytes": 2124211,
+        "sha256": "7663cee6b7bc1a47c16f382d03240c0a7a56586583704ad98a570fb8d3c18df6"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F6/model.pkl": {
+        "bytes": 2124209,
+        "sha256": "49ad373bd98cf31ccdcb120906c76b5902314aa7907091d785744ed81b280bc9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F7/model.pkl": {
+        "bytes": 2124215,
+        "sha256": "2204d60210dcc3171df17f823f54e813575d9f0d686b2db132500d87a37cbee2"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/S1F8/model.pkl": {
+        "bytes": 2124213,
+        "sha256": "32d2d31d93468cdb80cb13a5c4439c4c36f853eea06b35c11bf4aa22b18cf3c8"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/utils/model_template.pkl": {
+        "bytes": 1140,
+        "sha256": "24d192f0fab2f852c71521c2015824d641e72e2c81693686e9d9bc5bf3b65a9b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/NeuralNetTorch_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "69487b936a89a0d5dc968421d46da79f7211f122e1442c007b73e5753acd649f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L1/model.pkl": {
+        "bytes": 20731,
+        "sha256": "01e35f415e4f2265709f494117e612a627d6b3fccc61043650cb83bfc497b822"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L1/S1F1/model.pkl": {
+        "bytes": 125679237,
+        "sha256": "5c07d824da7f473d32eea3e4670641a8c05c04c3216d5c3c83512bc5e480047f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L1/utils/model_template.pkl": {
+        "bytes": 974,
+        "sha256": "784a760e60cc246dca9dcbf14aa07698fa8594a7c4b7250fe1ef7fbad7a5e027"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "9ee23a7b7c7ee800e870a6fa28b03da93eeacfaa214d212f7e344e85bbad430d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L2/model.pkl": {
+        "bytes": 40162,
+        "sha256": "239a1ad6d383bacfaa355928c5f0172194b331a04c873aafaba1bfbfc4ae903b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L2/S1F1/model.pkl": {
+        "bytes": 42808497,
+        "sha256": "2e79d7b5da6535aea1f12c56123e3f3bfeeaccf9dd93ec25bec08215c413d49d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L2/utils/model_template.pkl": {
+        "bytes": 974,
+        "sha256": "784a760e60cc246dca9dcbf14aa07698fa8594a7c4b7250fe1ef7fbad7a5e027"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestEntr_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "63030c737835aa623c52094ed7cce58fc3c2f81ae16a3de0b171a8707d7c314a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L1/model.pkl": {
+        "bytes": 18794,
+        "sha256": "3d84da2187caffad33a66e0c9eb5bdc69c083411c8ca3a17ece840e30a386e11"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L1/S1F1/model.pkl": {
+        "bytes": 140463113,
+        "sha256": "d546e2bafb377b16d652f9da362eeb70e1e673d7fdfe7ab886d1710e64966eb4"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L1/utils/model_template.pkl": {
+        "bytes": 971,
+        "sha256": "6fbebd4e7ce58a0886757d06bf3249465ddd0bf112a9374deb3987a37338f65d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "dfab308b74639ddd2027372fd378723c1faa708aaea60e9f5d44d2dfa286e1db"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L2/model.pkl": {
+        "bytes": 40162,
+        "sha256": "3fb9971c27156d501e07f8c42b3b387bb9426a11719faaeac7fff1c1c3685651"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L2/S1F1/model.pkl": {
+        "bytes": 45187036,
+        "sha256": "187ff5d4652e40d092b9951a93f5f0b982728676f6f1b30c0f1b9ccf6937787f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L2/utils/model_template.pkl": {
+        "bytes": 971,
+        "sha256": "6fbebd4e7ce58a0886757d06bf3249465ddd0bf112a9374deb3987a37338f65d"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/RandomForestGini_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "2fcd115a5d291b96ed674de463bf1de24d37d804038d8ca9fdf45f9fda315d30"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/trainer.pkl": {
+        "bytes": 22889,
+        "sha256": "436c4794f8bddc073406d56cb8f5216d1ed3eed970624636e0a6c73adc47d81c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/WeightedEnsemble_L2/model.pkl": {
+        "bytes": 25064,
+        "sha256": "98fcb2b7186180846bd9258cf7b305a8677290b6a85a6c7f914d80e5a605493b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/WeightedEnsemble_L2/utils/model_template.pkl": {
+        "bytes": 1095,
+        "sha256": "ca7a0dd1d86f1c7d4d0207910283ea1aca9a02c265b7595a2ff46ec2be04b77b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/WeightedEnsemble_L2/utils/oof.pkl": {
+        "bytes": 81280,
+        "sha256": "c227cd6970ca3a4d5231d55422f079b14e4ffab012b48506ee929eb9a53203f5"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/WeightedEnsemble_L3/model.pkl": {
+        "bytes": 22505,
+        "sha256": "68c0b774ce161b7e9bc66f0bb33d8ffdb73cacfa9db63485e69ff215cbf98e6a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/WeightedEnsemble_L3/utils/model_template.pkl": {
+        "bytes": 1095,
+        "sha256": "ca7a0dd1d86f1c7d4d0207910283ea1aca9a02c265b7595a2ff46ec2be04b77b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/WeightedEnsemble_L3/utils/oof.pkl": {
+        "bytes": 81280,
+        "sha256": "9c7a8226d52908211151920b502259d97dc884ee30a09be1e19c4c63febc45db"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/model.pkl": {
+        "bytes": 21001,
+        "sha256": "f2a5643a8831efbfeec8d8b03abc33c63f58458bc8a70bf910b9678e3b2dade2"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F1/model.pkl": {
+        "bytes": 42379,
+        "sha256": "df0bee5864efda235e4920965d5cd1c0bbfa27a87972c8e8ba538de15c42ee4b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F1/xgb.ubj": {
+        "bytes": 9947742,
+        "sha256": "c51e79159eb54ba5a827d682c4b5b06fc7a2ed5ffd49b27edfe9e94f0d9e9d71"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F2/model.pkl": {
+        "bytes": 42379,
+        "sha256": "4cea3793f9a63d878a133f650d56a647e0ae947ff101d7402bc02138cccf0a90"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F2/xgb.ubj": {
+        "bytes": 12173860,
+        "sha256": "04cdaf7d97ccac6e1cbbb202f7890c6fe5afd1ab677ce2cdc1a80c7c0082ba3b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F3/model.pkl": {
+        "bytes": 42379,
+        "sha256": "44ea98a625d104e3d4b91b75ec773e3ea3cd2d673ba7fb894623296b501cc32b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F3/xgb.ubj": {
+        "bytes": 24958112,
+        "sha256": "d25bb8d2c72502ebd3ab7c97303968d520ac587dafd0941b950955605773255a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F4/model.pkl": {
+        "bytes": 42379,
+        "sha256": "86680968be783baa77eb204202b94ff08912d6804cd0a6dcaaa172ef4917d291"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F4/xgb.ubj": {
+        "bytes": 10706053,
+        "sha256": "b0bb9c4e1dc629c9ac7d9b472d78d4c07a16fe2001df98e97f15fb85cb8b672a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F5/model.pkl": {
+        "bytes": 42379,
+        "sha256": "96dd074e3111714b3af2825673a8e2883b801c81c6e38f1f703d0efdf52ad5f6"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F5/xgb.ubj": {
+        "bytes": 15188308,
+        "sha256": "8b98e7e350ab20d9d5713aad554a5765adb2dc2e11e28958b64fb707d1654c5f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F6/model.pkl": {
+        "bytes": 42379,
+        "sha256": "f4fba935be170383fa96ee6ec202ec27a75f620f579eef5d3fe609ba31e852f3"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F6/xgb.ubj": {
+        "bytes": 11847508,
+        "sha256": "7e687486f44a78b751fc22f7bdc731e39a45c5f7f913f1eef0b13d5e1ad81378"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F7/model.pkl": {
+        "bytes": 42379,
+        "sha256": "723d2a4001b4bb6b477a96daeef20c1435ccc8ddde88fcf62bd9a107422a1a9f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F7/xgb.ubj": {
+        "bytes": 13272854,
+        "sha256": "4fd47d086f7e2e827c59cf80cb5dedc0412589f786b5a91d79d4cb18169670aa"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F8/model.pkl": {
+        "bytes": 42379,
+        "sha256": "61c673e2f982b45255e7929527c8cfc3bc692e56f2f4eef51045427f5a0da108"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/S1F8/xgb.ubj": {
+        "bytes": 14814171,
+        "sha256": "5d359e16d7b84b2bd717eef098d0943c0dbc48162c0744ffa2ad7854967bb880"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/utils/model_template.pkl": {
+        "bytes": 950,
+        "sha256": "0faf27143f5fcc6ae255aebbba4eba85729cd7b695a1d96cff0c2e1eaf1e5ee8"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L1/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "e734d3a8dc2e2e9f5698babe1e1b6f5ab90edf062015a88bf76dc1a7090aaa97"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/model.pkl": {
+        "bytes": 40504,
+        "sha256": "0e508a2295c4d240713d31058bb5ff00025e5828d026a815d12f56f45f62a190"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F1/model.pkl": {
+        "bytes": 55817,
+        "sha256": "7258c8ce7c49a1d90773a770e0d09daf373f836fd83a01e5ad7305242068ee71"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F1/xgb.ubj": {
+        "bytes": 2988867,
+        "sha256": "42d1107249071742df29aa71d19c3600ad2595527c343f32047515ff99a46b1f"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F2/model.pkl": {
+        "bytes": 55817,
+        "sha256": "6af40ce365c0803ba41a43b7612b9fb8ae6a3136dc071e88d6b37104327e6f71"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F2/xgb.ubj": {
+        "bytes": 2986264,
+        "sha256": "d4537fb2c8824e74db691c4f1fd9728c6f162b2256eebb4571479ab0b23d1a2e"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F3/model.pkl": {
+        "bytes": 55817,
+        "sha256": "37cb0cc3528f5de9cdd869f84172f7e5a7039e4cec4238be8d78c5f443b769e9"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F3/xgb.ubj": {
+        "bytes": 3268417,
+        "sha256": "31b80ea03f19d2baf057fc6fd4a4ea382bc31e7fa8ec8b06ad2af688304f4efb"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F4/model.pkl": {
+        "bytes": 55817,
+        "sha256": "71d25cede4922902e4d69f1735dda3efc99fa5713d54c3421fd16707d9395c1b"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F4/xgb.ubj": {
+        "bytes": 2908326,
+        "sha256": "864249da1f3e8f3a0e267aa066ac1c0c017ec4f51033aeacdcc55fb8eb65edfb"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F5/model.pkl": {
+        "bytes": 55817,
+        "sha256": "00133b9eefeb5099effbdddd36bf6d6abbf72f63eea6605ff81294b6eefaa0ef"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F5/xgb.ubj": {
+        "bytes": 3186472,
+        "sha256": "822e1104183652cebae3a907ed832845fce7189b904f7dc6df5ab97639b9959e"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F6/model.pkl": {
+        "bytes": 55817,
+        "sha256": "ebe14d58a83fe98eb23fdafbf2c7f28601949082466139c5a8b22b191eb726c4"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F6/xgb.ubj": {
+        "bytes": 3774640,
+        "sha256": "f08ad3a98ff7d1787da7c230341dedb97f11a4c166347abdf2b22e835f04d65a"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F7/model.pkl": {
+        "bytes": 55817,
+        "sha256": "42112a90a4185c7aedc22c8f361afc88bc372f081d786da435b8cec0aececb73"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F7/xgb.ubj": {
+        "bytes": 3132416,
+        "sha256": "891ed0e33115a80eddf8b46390754a3b54b7589e1c3377d6bfaa180b539c76c0"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F8/model.pkl": {
+        "bytes": 55817,
+        "sha256": "10b7591b48fff282af1e452bdd0562ed3cc5bcd08ca53c12a9184b95e4a7990c"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/S1F8/xgb.ubj": {
+        "bytes": 3165989,
+        "sha256": "18094e657362eb0e7108ab9199c669d0252fa8569993e93bb12b65f5a43c4705"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/utils/model_template.pkl": {
+        "bytes": 950,
+        "sha256": "0faf27143f5fcc6ae255aebbba4eba85729cd7b695a1d96cff0c2e1eaf1e5ee8"
+      },
+      "MetalNet_metal_type_AutogluonModels/models/XGBoost_BAG_L2/utils/oof.pkl": {
+        "bytes": 786610,
+        "sha256": "3b60f8854e1c9493d8066093c883c650a46a11b96f7e8b4bf1bedc684f18c4a1"
+      },
+      "MetalNet_metal_type_AutogluonModels/predictor.pkl": {
+        "bytes": 765,
+        "sha256": "93b2ddb6756965c404e5a9973adc262e8f5b9958af8db2f6f3b8e703c066132c"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/CatBoost_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "bf05d9e0e93ca2f32d83d20ca21ba3bfc5135d8300cd79b4d89332ae0d3ad4c9"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/CatBoost_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "2fc96972055e292bb8c49e161db9aeaa44027f1921cbd031bbc070aa5fb9217c"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/ExtraTreesEntr_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "187e8ffa65a923ec3b4d09c25fcdbdf6df865e1d1b1fe40aebe6743d2a13c22f"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/ExtraTreesEntr_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "48fa570dd38ca87462d890e1951eed910d4e9edcccbc5822c0c83b39dbd29e20"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/ExtraTreesGini_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "de05ccf7b864fba824e814c2c0f615c87949658b360a6542d395da80febe891c"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/ExtraTreesGini_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "afcf0e4e70d2a368b51ad07020f0f6c7a1bc874b239d488bb73d2e2b1cbe3c49"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/KNeighborsDist_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "3e7da8e46a0fb220fdd4ec3f98edac1213e618a48fdaaf5210a20ca611bae576"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/KNeighborsUnif_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "1b667d0b48251c672c60a8565711cceb4ce62edd2893c335da3b171d5b90013a"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/LightGBM_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "be3c2df82bb6098ad3ebae46a39e9346e69283d79f01db7bd44581f7e85663e2"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/LightGBM_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "c0e519e0fda0f84d96b28213f3bd71cfdb6b730a77485e45afac8f131d2b42cf"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/LightGBMLarge_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "659f40b9e66e90f5e795fac60318d0eba40d796867066920d0dde9f98d068e2f"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/LightGBMLarge_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "8e73df046bf5bc26674002ca33a78a177604e0c45b5f44b7ca6a5f1e416514ca"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/LightGBMXT_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "1a1596647d426748eb4e2943e7bd3ea968572c856b3a827ce8ac9e1602f70aaa"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/LightGBMXT_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "29d294eb54822bc3dc9b0739997bafe8e00ce3ca53b4c6849a74d549b6444720"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/NeuralNetFastAI_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "2c3c6ba704496cc6c3bd3763c15ad3f04a93b084d6ced7a0f4f6c60ee78547ab"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/NeuralNetFastAI_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "d08e3831855c9e05a81aad9347c1ba658b7d0144eee478b8cd3876efc0188c37"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/NeuralNetTorch_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "f79a7b65afb21256d8ee34d2b52f2cb759f8dc789ae72dae7f609e0318d60688"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/NeuralNetTorch_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "2b9827ed0323966b37b93b8ac7a6f1194d5193dd271f4e9ce06ce208c151b890"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/RandomForestEntr_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "2368b3956dfedd7b5a6d6e355d494a1f0c41f87c6bf8c5071c370a2c9197e0a7"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/RandomForestEntr_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "6aab01b2306ca445d2556a8b15b1c6d27f0afd91fe3edf6c4440ce89de5394f7"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/RandomForestGini_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "90ccfd4da3939b7ced077fa0a973c1fa5f3492a070fdf278f82777825d687815"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/RandomForestGini_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "16b09ff185b3e7a53251cbf92281a67b07d9a96221585053ecbb6103c23bdcd7"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/XGBoost_BAG_L1/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "762cea9bde8f9151d033ac63dd18ac03097943fce4474b33d8b14f98ae3516d1"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/attr/XGBoost_BAG_L2/y_pred_proba_val.pkl": {
+        "bytes": 79362,
+        "sha256": "cd7871f1353ff69b601add931c57b9907d52005820647086286e3d75b13b49e7"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/data/X.pkl": {
+        "bytes": 89615246,
+        "sha256": "a0279f9e70f5d9d007b1c585b954bc652a5f699b803bd36017b1de59f7aaa651"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/data/X_val.pkl": {
+        "bytes": 9238965,
+        "sha256": "79b77d14fe6b36cd4247ae2a5c48f3ab178d03fcb8691f2d78568531b7ee8b8a"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/data/y.pkl": {
+        "bytes": 297764,
+        "sha256": "a79563d5cbbf407efa0f647830f175530ff4855cac85e63b10350c72b8a95280"
+      },
+      "MetalNet_metal_type_AutogluonModels/utils/data/y_val.pkl": {
+        "bytes": 31288,
+        "sha256": "b78a1e8d241fbf12c2d192a91c78b773016883e00553570d579343f09748b7c1"
+      }
+    }
+  },
+  "checkpoints": {
+    "esm2_t33_650M_UR50D-contact-regression.pt": {
+      "bytes": 3687,
+      "sha256": "8ffe6edbd4173dc8d45c2cd5cb27d43aad77ec26b4c768200c58ae1f96693575"
+    },
+    "esm2_t33_650M_UR50D.pt": {
+      "bytes": 2604537549,
+      "sha256": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c"
+    },
+    "esm_msa1b_t12_100M_UR50S-contact-regression.pt": {
+      "bytes": 1409,
+      "sha256": "003b2a704d26cf2326a0915bcbc9c8b5aeaaa21fae061052c49302af8156da66"
+    },
+    "esm_msa1b_t12_100M_UR50S.pt": {
+      "bytes": 1387625262,
+      "sha256": "b8f276f513fd8bdfcb0c8ae38371075e35f4af559449e5212374a08880a20429"
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+ "_doc": "Family rule (EXP092/EXP093, 2026-12-01). A protein belongs to family F only when one of F's signature Pfam domains passes Pfam's own gathering threshold, and no competitor domain (a regulator family outside the predictor's set) passes its threshold with a higher bit score. A near-threshold member is rescued by homology: a signature domain of F hits at E <= weak_evalue and the nearest curated TF of family F is at >= homology_min_identity. Domains in tf_pfam.hmm not listed under `signature` never call a family: `excluded` says why. Source: jjr-ssn-analysis analysis/family_kb/site_evidence_v3 (signature_pfams.json, competitor_pfams.json); competitor HMMs in competitor_pfams.hmm (InterPro Pfam). `homology_domains` (EXP094) may stand in for the weak signature hit.",
+ "weak_evalue": 0.001,
+ "homology_min_identity": 0.4,
+ "homology_domains": {
+  "_doc": "Domains that count as the weak hit of the homology rescue, never as a family call (EXP094). HTH_20 is the ArsR-type winged HTH: 2,642 of the 74,698 ArsR SSN members carry it without an HTH_5 hit at E <= 1e-3, and 99 % of those have an ArsR nearest curated TF; it also occurs outside the family, so it counts only with >= homology_min_identity to a curated ArsR TF or the ArsR SSN.",
+  "ArsR/SmtB": {
+   "PF12840": "HTH_20"
+  }
+ },
+ "signature": {
+  "AraC/XylS": {
+   "PF00165": "HTH_AraC",
+   "PF12833": "HTH_18",
+   "PF22404": "ToxT_N"
+  },
+  "ArgR": {
+   "PF01316": "Arg_repressor",
+   "PF02863": "Arg_repressor_C"
+  },
+  "ArsR/SmtB": {
+   "PF01022": "HTH_5"
+  },
+  "CopY": {
+   "PF03965": "Penicillinase_R"
+  },
+  "CsoR/FrmR": {
+   "PF02583": "Trns_repr_metal"
+  },
+  "DtxR/MntR": {
+   "PF01325": "Fe_dep_repress",
+   "PF02742": "Fe_dep_repr_C",
+   "PF18357": "DtxR"
+  },
+  "Fur": {
+   "PF01475": "FUR"
+  },
+  "GntR": {
+   "PF00392": "GntR",
+   "PF07729": "FCD",
+   "PF07702": "UTRA",
+   "PF07840": "FadR_C"
+  },
+  "HxlR": {
+   "PF01638": "HxlR"
+  },
+  "IclR-type": {
+   "PF09339": "HTH_IclR",
+   "PF01614": "IclR_C"
+  },
+  "LacI/GalR": {
+   "PF00356": "LacI"
+  },
+  "LuxR-type / FixJ": {
+   "PF00196": "GerE",
+   "PF03472": "Autoind_bind"
+  },
+  "LysR-type (LTTR)": {
+   "PF00126": "HTH_1",
+   "PF03466": "LysR_substrate"
+  },
+  "MarR/SlyA": {
+   "PF01047": "MarR",
+   "PF12802": "MarR_2"
+  },
+  "MerR": {
+   "PF00376": "MerR",
+   "PF13411": "MerR_1"
+  },
+  "NiaR": {
+   "PF02829": "3H"
+  },
+  "NikR": {
+   "PF08753": "NikR_C"
+  },
+  "Rrf2": {
+   "PF02082": "Rrf2"
+  },
+  "SsuR": {
+   "PF21906": "WHD_NrtR"
+  },
+  "TetR/AcrR": {
+   "PF00440": "TetR_N",
+   "PF02909": "TetR_C_1",
+   "PF08360": "TetR_C_5",
+   "PF08361": "TetR_C_2",
+   "PF08362": "TetR_C_3",
+   "PF09209": "CecR_C",
+   "PF13977": "TetR_C_6",
+   "PF14246": "TetR_C_7",
+   "PF14278": "TetR_C_8",
+   "PF16295": "TetR_C_10",
+   "PF16859": "TetR_C_11",
+   "PF16925": "TetR_C_13",
+   "PF17754": "TetR_C_14",
+   "PF17925": "TetR_C_20",
+   "PF17926": "TetR_C_21",
+   "PF17928": "TetR_C_22",
+   "PF17932": "TetR_C_24",
+   "PF17937": "TetR_C_28",
+   "PF17939": "TetR_C_30",
+   "PF17940": "TetR_C_31",
+   "PF18665": "TetR_C_37",
+   "PF21306": "TetR_C_40",
+   "PF21313": "EthR_C",
+   "PF21351": "TetR_C_41",
+   "PF21597": "TetR_C_43",
+   "PF21626": "TetR-C_39",
+   "PF21776": "TetR_C_44",
+   "PF21935": "TetR_C_45",
+   "PF21943": "TetR_C_46",
+   "PF21993": "TetR_C_13_2"
+  },
+  "TrpR": {
+   "PF01371": "Trp_repressor"
+  },
+  "VanR-type": {
+   "PF03551": "PadR"
+  }
+ },
+ "excluded": {
+  "PF12840": "HTH_20 'Helix-turn-helix domain': generic winged HTH; labelled CRP (E 3.6e-6) and B. subtilis sigma factors ArsR",
+  "PF13412": "HTH_24 'Winged helix-turn-helix DNA-binding': generic; labelled LexA and Lrp ArsR",
+  "PF01037": "AsnC_trans_reg 'Lrp/AsnC ligand binding domain': the Lrp family's own domain, mapped to ArsR",
+  "PF08279": "HTH_11 'HTH domain': generic (DeoR-like); labelled SpoIIID, TyrR, CodY NiaR",
+  "PF02311": "AraC_binding: cupin-like ligand domain, also in non-AraC regulators (E. coli PuuR passes GA)",
+  "PF14525": "AraC_binding_2: cupin-like, as above",
+  "PF01497": "Peripla_BP_2: periplasmic binding protein, not a regulator domain",
+  "PF00532": "Peripla_BP_1: periplasmic/sugar binding, shared by transporters",
+  "PF13377": "Peripla_BP_3: as above",
+  "PF13407": "Peripla_BP_4: as above",
+  "PF22177": "PBP1_XylR: periplasmic-binding fold",
+  "PF01965": "DJ-1_PfpI: enzyme fold",
+  "PF03061": "4HBT: thioesterase superfamily (labelled FapR AraC)",
+  "PF00155": "Aminotran_1_2: aminotransferase, mostly enzymes",
+  "PF02080": "TrkA_C: ion-channel regulatory domain",
+  "PF07848": "PaaX: the PaaX family, not GntR",
+  "PF08223": "PaaX_C: PaaX family (labelled H-NS GntR at E 1.6e-4)",
+  "PF20803": "PaaX_M: PaaX family",
+  "PF06445": "GyrI-like: shared by AraC-family Rob and MerR-family BmrR",
+  "PF22267": "MlrA_C: MlrA-specific, carries no family call beyond its MerR HTH",
+  "PF22270": "MlrA_helical: as above",
+  "PF00497": "SBP_bac_3: solute-binding protein family 3",
+  "PF02178": "AT_hook: short DNA-binding motif, not family-specific",
+  "PF00293": "NUDIX: enzyme domain",
+  "PF10400": "Vir_act_alpha_C: not family-defining"
+ },
+ "competitor": {
+  "PF00027": {
+   "family": "CRP/FNR",
+   "name": "cNMP_binding"
+  },
+  "PF00072": {
+   "family": "response_regulator",
+   "name": "Response_reg"
+  },
+  "PF00140": {
+   "family": "sigma70",
+   "name": "Sigma70_r1_2"
+  },
+  "PF00158": {
+   "family": "sigma54_activator",
+   "name": "Sigma54_activat"
+  },
+  "PF00325": {
+   "family": "CRP/FNR",
+   "name": "Crp"
+  },
+  "PF00455": {
+   "family": "DeoR",
+   "name": "DeoRC"
+  },
+  "PF00480": {
+   "family": "ROK",
+   "name": "ROK"
+  },
+  "PF00486": {
+   "family": "response_regulator",
+   "name": "Trans_reg_C"
+  },
+  "PF00717": {
+   "family": "LexA",
+   "name": "Peptidase_S24"
+  },
+  "PF00816": {
+   "family": "H-NS",
+   "name": "Histone_HNS"
+  },
+  "PF01037": {
+   "family": "Lrp/AsnC",
+   "name": "AsnC_trans_reg"
+  },
+  "PF01380": {
+   "family": "RpiR",
+   "name": "SIS"
+  },
+  "PF01381": {
+   "family": "XRE",
+   "name": "HTH_3"
+  },
+  "PF01418": {
+   "family": "RpiR",
+   "name": "HTH_6"
+  },
+  "PF01726": {
+   "family": "LexA",
+   "name": "LexA_DNA_bind"
+  },
+  "PF02954": {
+   "family": "sigma54_activator",
+   "name": "HTH_8"
+  },
+  "PF04397": {
+   "family": "response_regulator",
+   "name": "LytTR"
+  },
+  "PF04539": {
+   "family": "sigma70",
+   "name": "Sigma70_r3"
+  },
+  "PF04542": {
+   "family": "sigma70",
+   "name": "Sigma70_r2"
+  },
+  "PF04545": {
+   "family": "sigma70",
+   "name": "Sigma70_r4"
+  },
+  "PF06018": {
+   "family": "CodY",
+   "name": "CodY"
+  },
+  "PF07848": {
+   "family": "PaaX",
+   "name": "PaaX"
+  },
+  "PF08220": {
+   "family": "DeoR",
+   "name": "HTH_DeoR"
+  },
+  "PF08222": {
+   "family": "CodY",
+   "name": "HTH_CodY"
+  },
+  "PF08223": {
+   "family": "PaaX",
+   "name": "PaaX_C"
+  },
+  "PF08281": {
+   "family": "sigma70",
+   "name": "Sigma70_r4_2"
+  },
+  "PF12116": {
+   "family": "SpoIIID",
+   "name": "SpoIIID"
+  },
+  "PF12844": {
+   "family": "XRE",
+   "name": "HTH_19"
+  },
+  "PF13404": {
+   "family": "Lrp/AsnC",
+   "name": "HTH_AsnC-type"
+  },
+  "PF13443": {
+   "family": "XRE",
+   "name": "HTH_26"
+  },
+  "PF13545": {
+   "family": "CRP/FNR",
+   "name": "HTH_Crp_2"
+  },
+  "PF13560": {
+   "family": "XRE",
+   "name": "HTH_31"
+  },
+  "PF20803": {
+   "family": "PaaX",
+   "name": "PaaX_M"
+  }
+ },
+ "compatible": {
+  "response_regulator": [
+   "LuxR-type / FixJ"
+  ]
+ }
+}

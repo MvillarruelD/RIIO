@@ -1,0 +1,72 @@
+cluster_id	family	name	manuscript_label	representative	raw_cluster	source
+ArsR_c1	ArsR/SmtB	As1 · ecArsR	As1	ecArsR	4	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c2	ArsR/SmtB	Me1 · CzrA/SmtB	Me1	CzrA/SmtB	2	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c3	ArsR/SmtB	As3 · cgArsR	As3	cgArsR	7	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c4	ArsR/SmtB	As2 · afArsR	As2	afArsR	5	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c5	ArsR/SmtB	Me5 · mtSmtB	Me5	mtSmtB	16	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c6	ArsR/SmtB	Me4 · CmtR	Me4	CmtR	13	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c7	ArsR/SmtB	Rs1 · SqrR/BigR	Rs1	SqrR/BigR	3	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c8	ArsR/SmtB	Rs2 · CyeR/RexT	Rs2	CyeR/RexT	8	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c9	ArsR/SmtB	Me3 · bsSdpR	Me3	bsSdpR	12	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+ArsR_c10	ArsR/SmtB	raw c151 · not in the manuscript			151	SqrR_v24 ED Fig. 1b via Cluster_unknown/analyze/cluster_metal_census.py
+CopY_c1	CopY	CopY c1 · CopY		CopY		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CopY_c2	CopY	CopY c2 · BlaI/CopY-like		BlaI/CopY-like		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CopY_c3	CopY	CopY c3 · BlaI-like		BlaI-like		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CopY_c4	CopY	CopY c4 · BlaI/MecI		BlaI/MecI		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_bsCsoR	CsoR/FrmR	bsCsoR		CsoR/RicR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_ecFrmR	CsoR/FrmR	ecFrmR		FrmR/RcnR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_ecRcnR	CsoR/FrmR	ecRcnR		RcnR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_mtCsoR	CsoR/FrmR	mtCsoR		CsoR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_saCstR	CsoR/FrmR	saCstR		CstR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_scCstR	CsoR/FrmR	scCstR		CsoR/CstR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_seFrmR_group	CsoR/FrmR	seFrmR group		FrmR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_spNreA	CsoR/FrmR	spNreA		CsoR-like		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_syInrS	CsoR/FrmR	syInrS		InrS		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+CsoR_ttCsoR	CsoR/FrmR	ttCsoR		CsoR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+DtxR_IdeR	DtxR/MntR	IdeR		IdeR/DtxR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+DtxR_bsMntR	DtxR/MntR	bsMntR		MntR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+DtxR_ecMntR	DtxR/MntR	ecMntR		MntR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+DtxR_mtMntR	DtxR/MntR	mtMntR		MntR/SirR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+DtxR_smSloR	DtxR/MntR	smSloR		SloR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_baMur	Fur	baMur		baMur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_bbBosR	Fur	bbBosR		bbBosR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_bjIrr	Fur	bjIrr		bjIrr		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_bsFur	Fur	bsFur		bsFur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_bsPerR	Fur	bsPerR		bsPerR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_bsZur	Fur	bsZur		bsZur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_cjFur	Fur	cjFur		cjFur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_ecFur	Fur	ecFur		ecFur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_ecZur	Fur	ecZur		ecZur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_liPerR	Fur	liPerR		liPerR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_mtFurB	Fur	mtFurB		mtFurB		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_mtZur	Fur	mtZur		mtZur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_scNur	Fur	scNur		scNur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Fur_scZur	Fur	scZur		scZur		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+GntR_c1	GntR	GntR c1 · GntR		GntR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+GntR_c2	GntR	GntR c2 · CitO/GntR		CitO/GntR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+GntR_c3	GntR	GntR c3 · PdhR/LldR		PdhR/LldR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+GntR_c4	GntR	GntR c4 · UxuR/ExuR		UxuR/ExuR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+GntR_c5	GntR	GntR c5 · LutR-like		LutR-like		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+LysR_ModE	LysR-type (LTTR)	ModE		ModE		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+LysR_c1	LysR-type (LTTR)	LysR c1 · CysB/CmpR		CysB/CmpR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+LysR_c2	LysR-type (LTTR)	LysR c2 · OxyR		OxyR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+MarR_OhrR	MarR/SlyA	OhrR		OhrR/SarZ		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+MarR_c1	MarR/SlyA	MarR c1 · AdcR		AdcR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+MarR_ecMarR	MarR/SlyA	ecMarR		MarR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+MerR_1	MerR	MerR c1 · ppCadR		ppCadR		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_10	MerR	MerR c10 · bsGlnR		bsGlnR		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_2	MerR	MerR c2 · CadR/PbrR691		CadR/PbrR691		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_3	MerR	MerR c3 · hiNmlR		hiNmlR		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_4	MerR	MerR c4 · ecSoxR		ecSoxR		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_5	MerR	MerR c5 · bsTnrA		bsTnrA		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_6	MerR	MerR c6 · bcMerR1		bcMerR1		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_7	MerR	MerR c7 · ecCueR		ecCueR		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_8	MerR	MerR c8 · bsYfmP		bsYfmP		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+MerR_9	MerR	MerR c9 · ecZntR		ecZntR		SSNs/MerR/fasta_x_cluster (cluster N = DB MerR_N = SDP ClusterN)
+NikR_c1	NikR	NikR c1 · NikR		NikR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Rrf2_ecIscR	Rrf2	ecIscR		IscR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Rrf2_saCymR	Rrf2	saCymR		CymR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Rrf2_scNsrR	Rrf2	scNsrR		NsrR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Rrf2_svRsrR	Rrf2	svRsrR		RsrR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+Rrf2_tpIscR	Rrf2	tpIscR		IscR-like		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
+TetR_c1_tetR	TetR/AcrR	TetR c1 · KstR2/TetR		KstR2/TetR		knowledge DB clade id (SSN cluster representative) + clade_label_override.representative
