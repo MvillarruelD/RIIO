@@ -143,5 +143,7 @@ with `python tools/linux_e2e.py --out /tmp/riio-e2e-fresh`; it requires network 
 See [Ubuntu verification](docs/INSTALL_LINUX.md#verify-real-engines-and-complete-predictions).
 
 Cite the associated study and record the RIIO release, predictor commit, reference-data fingerprint and
-run-input provenance. [Testing](docs/TESTING.md) and [distribution](docs/DISTRIBUTION.md) describe the
-existing verification and packaging contracts.
+run-input provenance. Full algorithmic, database, benchmark, and AlphaFold 3 / SDP census methods are
+documented in [METHODS.md](docs/METHODS.md) (see also `tfop params --markdown` for the live runtime
+parameter table, [DATA_FLOW.md](docs/DATA_FLOW.md), [TESTING.md](docs/TESTING.md), and
+[DISTRIBUTION.md](docs/DISTRIBUTION.md)).
